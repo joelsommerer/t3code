@@ -179,6 +179,8 @@ minimumReleaseAgeExclude:
   - "@opencode/schema@2.0.23"
 
 overrides:
+  # GHSA-9hmx-4f52-v64x / GHSA-xm6h-2993-3ch9: node-tar fixed only in 8.x.
+  tar: ">=8.0.0"
   # Keep jsdom's optional peer consistent so Vite+ has one test-runner instance.
   "@exodus/bytes>@noble/hashes": "1.8.0"
   # Earlier React Navigation declarations create a circular type alias in TypeScript 7.
