@@ -179,6 +179,8 @@ minimumReleaseAgeExclude:
   - "@opencode/schema@2.0.23"
 
 overrides:
+  # GHSA-w3gc-668g-rf8f: Windows command injection fixed in cross-spawn 7.1.1.
+  "cross-spawn@<7.1.2": 7.1.2
   # Keep jsdom's optional peer consistent so Vite+ has one test-runner instance.
   "@exodus/bytes>@noble/hashes": "1.8.0"
   # Earlier React Navigation declarations create a circular type alias in TypeScript 7.
