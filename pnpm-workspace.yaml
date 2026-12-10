@@ -179,6 +179,8 @@ minimumReleaseAgeExclude:
   - "@opencode/schema@2.0.23"
 
 overrides:
+  # GHSA-4x64-245j-54h4 / GHSA-9j36-46c5-8qff / GHSA-2xp8-p559-r942: css-what < 8.1.0 overflows the stack on deeply nested selectors.
+  css-what: 8.1.0
   # Keep jsdom's optional peer consistent so Vite+ has one test-runner instance.
   "@exodus/bytes>@noble/hashes": "1.8.0"
   # Earlier React Navigation declarations create a circular type alias in TypeScript 7.
