@@ -179,6 +179,8 @@ minimumReleaseAgeExclude:
   - "@opencode/schema@2.0.23"
 
 overrides:
+  # GHSA-wp8c-jm64-5g84: jsdom allows ^8.0.1, which still resolves to the vulnerable 8.0.1.
+  "parse5@^8.0.1": ^8.1.1
   # Keep jsdom's optional peer consistent so Vite+ has one test-runner instance.
   "@exodus/bytes>@noble/hashes": "1.8.0"
   # Earlier React Navigation declarations create a circular type alias in TypeScript 7.
